@@ -80,6 +80,18 @@ Projeto de estudos para praticar lógica de programação e conceitos de Python.
 🔗 [Acessar repositório](https://github.com/sthefanypereira521-dotcom/sistema_bancario)
 
 
+## 📊 Estatísticas do GitHub
+
+![Estatísticas do GitHub](https://github-stats-extended.vercel.app/api?username=sthefanypereira521-dotcom&rank_icon=github&include_all_commits=true&theme=midnight-purple)
+
+
+
+## 🐍 Linguagens mais utilizadas
+
+![Linguagens mais utilizadas](https://github-stats-extended.vercel.app/api/top-langs?username=sthefanypereira521-dotcom&layout=compact&hide_title=true&langs_count=15&theme=midnight-purple)
+
+
+
 
 
 
@@ -93,6 +105,6 @@ Projeto de estudos para praticar lógica de programação e conceitos de Python.
 
 
 
-⭐ Obrigada por visitar meu perfil!
+
 
 
