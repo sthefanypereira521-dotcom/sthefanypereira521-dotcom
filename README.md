@@ -1,3 +1,8 @@
+![Sthefany](https://shieldcn.dev/header/gradient.svg?title=Sthefany&subtitle=Desenvolvedora+Backend&logo=github&logoColor=3d0311&mode=light&theme=purple&border=false)
+
+
+
+
 Olá! Eu sou a Sthefany 👋💜
 
 *Desenvolvedora Backend | Python | FastAPI*
