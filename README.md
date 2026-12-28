@@ -1,6 +1,6 @@
 Olá! Eu sou a Sthefany 👋💜
 
-Desenvolvedora Backend | Python | FastAPI
+*Desenvolvedora Backend | Python | FastAPI*
 
 Sou graduada em IoT (Internet das Coisas) e estou desenvolvendo minhas habilidades em backend com Python, construção de APIs REST, bancos de dados e arquitetura de software.
 
@@ -8,7 +8,7 @@ Gosto de aprender na prática, desenvolver projetos e acompanhar minha evoluçã
 
 
 
-💜 Sobre mim
+# 💜 Sobre mim
 
 - 🎓 Graduada em Internet das Coisas (IoT).
 - 🐍 Focada em desenvolvimento Backend com Python.
@@ -62,25 +62,33 @@ Gosto de aprender na prática, desenvolver projetos e acompanhar minha evoluçã
 
 
 
-## 🚀 Meus projetos
+# 🚀 Meus projetos
 
-### 🧩 Princípios SOLID
+## 🧩 Princípios SOLID
 Estudos práticos sobre os princípios SOLID aplicados ao desenvolvimento em Python.
 
 🔗 [Acessar repositório](https://github.com/sthefanypereira521-dotcom/s-o-l-i-d)
 
-### 🍕 Mini Sistema de Pizzaria
-Projeto para praticar o desenvolvimento de uma aplicação utilizando Python e conceitos de backend.
+
+
+## 🍕 Mini Sistema de Pizzaria
+*Projeto para praticar o desenvolvimento de uma aplicação:* 
+API para gerenciar pedidos de uma pizzaria: cadastro de usuários, autenticação, criação de pedidos e itens de pedido, com controle de acesso via token (usuários comuns e admin). O projeto também possui uma interface frontend.
 
 🔗 [Acessar repositório](https://github.com/sthefanypereira521-dotcom/mini_sistema_pizzaria)
 
-### 🏦 Sistema Bancário
-Projeto de estudos para praticar lógica de programação e conceitos de Python.
+
+
+## 🏦 Sistema Bancário
+*Projeto de estudos para praticar:*
+API REST para um sistema bancario, com interface web para cadastro, login, consulta de saldo e movimentacoes. Tecnologias: Python, FastAPI  SQLite e Autenticacao JWT,  Frontend: React, TypeScript e Vite.
 
 🔗 [Acessar repositório](https://github.com/sthefanypereira521-dotcom/sistema_bancario)
 
 
-## 📊 Estatísticas do GitHub
+
+
+# 📊 Estatísticas do GitHub
 
 ![Estatísticas do GitHub](https://github-stats-extended.vercel.app/api?username=sthefanypereira521-dotcom&rank_icon=github&include_all_commits=true&theme=midnight-purple)
 
