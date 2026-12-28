@@ -8,7 +8,7 @@ Gosto de aprender na prática, desenvolver projetos e acompanhar minha evoluçã
 
 
 
-# 💜 Sobre mim
+## 💜 Sobre mim
 
 - 🎓 Graduada em Internet das Coisas (IoT).
 - 🐍 Focada em desenvolvimento Backend com Python.
@@ -62,16 +62,20 @@ Gosto de aprender na prática, desenvolver projetos e acompanhar minha evoluçã
 
 
 
-# 🚀 Meus projetos
+## 🚀 Meus projetos
 
-## 🧩 Princípios SOLID
+
+### 🧩 Princípios SOLID
 Estudos práticos sobre os princípios SOLID aplicados ao desenvolvimento em Python.
+cada principio possui uma pasta com 2 a 3 exemplos e README.md com uma explicaçao sobre o principio que for abordado.
 
 🔗 [Acessar repositório](https://github.com/sthefanypereira521-dotcom/s-o-l-i-d)
 
 
 
-## 🍕 Mini Sistema de Pizzaria
+
+
+### 🍕 Mini Sistema de Pizzaria
 *Projeto para praticar o desenvolvimento de uma aplicação:* 
 API para gerenciar pedidos de uma pizzaria: cadastro de usuários, autenticação, criação de pedidos e itens de pedido, com controle de acesso via token (usuários comuns e admin). O projeto também possui uma interface frontend.
 
@@ -79,7 +83,10 @@ API para gerenciar pedidos de uma pizzaria: cadastro de usuários, autenticaçã
 
 
 
-## 🏦 Sistema Bancário
+
+
+
+### 🏦 Sistema Bancário
 *Projeto de estudos para praticar:*
 API REST para um sistema bancario, com interface web para cadastro, login, consulta de saldo e movimentacoes. Tecnologias: Python, FastAPI  SQLite e Autenticacao JWT,  Frontend: React, TypeScript e Vite.
 
@@ -88,13 +95,13 @@ API REST para um sistema bancario, com interface web para cadastro, login, consu
 
 
 
-# 📊 Estatísticas do GitHub
+### 📊 Estatísticas do GitHub
 
 ![Estatísticas do GitHub](https://github-stats-extended.vercel.app/api?username=sthefanypereira521-dotcom&rank_icon=github&include_all_commits=true&theme=midnight-purple)
 
 
 
-## 🐍 Linguagens mais utilizadas
+### 🐍 Linguagens mais utilizadas
 
 ![Linguagens mais utilizadas](https://github-stats-extended.vercel.app/api/top-langs?username=sthefanypereira521-dotcom&layout=compact&hide_title=true&langs_count=15&theme=midnight-purple)
 
@@ -107,7 +114,13 @@ API REST para um sistema bancario, com interface web para cadastro, login, consu
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sthefany-pereira-dev)
 
+
+
+
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sthefanypereira521-dotcom)
+
+
+
 
 [![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-8A2BE2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://portifolio-sthefany.onrender.com/)
 
