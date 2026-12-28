@@ -19,23 +19,26 @@ Gosto de aprender na prática, desenvolver projetos e acompanhar minha evoluçã
 
 💻 Tecnologias
 
-## 💻 Tecnologias
 
-### 🎨 Frontend
+
+## 🎨 Frontend
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-### ⚙️ Backend
+
+## ⚙️ Backend
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 
-### 🗄️ Banco de dados
+
+## 🗄️ Banco de dados
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+
 
 
 📚 Estudos atuais
@@ -53,19 +56,21 @@ Estou desenvolvendo um projeto simples com Python para praticar os conceitos de 
 
 O objetivo é compreender o funcionamento desses mecanismos e explorar sua aplicação no desenvolvimento backend.
 
+
  Projetos em destaque
 
 🧩 Estudos de SOLID
 
 Repositório dedicado aos meus estudos sobre os princípios SOLID e sua aplicação na organização do código.
 
-🔗 "Acessar o repositório SOLID" (https://github.com/sthefanypereira521-dotcom/s-o-l-i-d)
+🔗![Acessar o repositório SOLID] 
+(https://github.com/sthefanypereira521-dotcom/s-o-l-i-d)
 
 🍕 Mini Sistema Pizzaria
 
 API para gerenciamento de pedidos de uma pizzaria, com funcionalidades relacionadas a usuários, autenticação e pedidos.
 
-🔗 "Ver projeto no GitHub" (https://github.com/sthefanypereira521-dotcom/mini_sistema_pizzaria)
+🔗![Ver projeto no GitHub] (https://github.com/sthefanypereira521-dotcom/mini_sistema_pizzaria)
 
 🏦 Sistema Bancário
 
